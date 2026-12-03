@@ -14,7 +14,7 @@ export function CallingCard() {
           Armaan Koyalkar
         </h1>
         <p className="text-pretty text-lg leading-relaxed text-background/80 md:text-xl">
-          IT undergraduate specializing in Full-Stack Development, AI/ML, and Cloud Technologies.
+          IT undergraduate specializing in Full-Stack Development, AI/ML, and DevOps.
         </p>
       </header>
 
