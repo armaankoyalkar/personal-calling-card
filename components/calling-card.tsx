@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from 'lucide-react'
+import { Mail, MapPin } from 'lucide-react'
 import { ExperienceList } from '@/components/experience-list'
 import { ProjectList } from '@/components/project-list'
 import { Section } from '@/components/section'
@@ -64,10 +64,6 @@ export function CallingCard() {
             <MapPin aria-hidden="true" className="size-5" />
             {CONTACT.location}
           </p>
-          <a href={CONTACT.phoneHref} className={CONTACT_LINK_CLASS}>
-            <Phone aria-hidden="true" className="size-5" />
-            {CONTACT.phone}
-          </a>
           <a href={`mailto:${CONTACT.email}`} className={CONTACT_LINK_CLASS}>
             <Mail aria-hidden="true" className="size-5" />
             {CONTACT.email}

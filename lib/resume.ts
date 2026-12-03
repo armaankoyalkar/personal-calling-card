@@ -18,8 +18,6 @@ export type SkillCategory = {
 
 export const CONTACT = {
   location: 'Hyderabad, India',
-  phone: '+91 93464 46694',
-  phoneHref: 'tel:+919346446694',
   email: 'armaankoyalkar@gmail.com',
 } as const
 
