@@ -13,8 +13,11 @@ export function CallingCard() {
         <h1 className="text-balance text-5xl leading-none font-semibold tracking-tight md:text-7xl">
           Armaan Koyalkar
         </h1>
+        <p className="text-balance font-mono text-sm uppercase tracking-widest text-background/70">
+          Building practical technology solutions and always learning new ones
+        </p>
         <p className="text-pretty text-lg leading-relaxed text-background/80 md:text-xl">
-          IT undergraduate specializing in Full-Stack Development, AI/ML, and Cloud Technologies.
+          IT undergraduate specializing in Full-Stack Development, AI/ML, and DevOps.
         </p>
       </header>
 
