@@ -25,6 +25,8 @@ export const TAGLINE = 'Building practical technology solutions and always learn
 
 export const HEADLINE = 'IT undergraduate specializing in Full-Stack Development, AI/ML, and DevOps.'
 
+export const CARD_FOCUS: readonly string[] = ['Full-Stack', 'AI/ML', 'DevOps', 'AWS', 'React', 'Python']
+
 export const SUMMARY =
   'Information Technology undergraduate with hands-on experience in full-stack development, cloud infrastructure, DevOps, and AI/ML. Built and deployed multi-tier AWS applications with Terraform and Jenkins/Docker CI/CD, MERN and Python (Flask/FastAPI) web applications, and production-style ML systems including a Grad-CAM-explained retinal-disease classifier and a learning-to-rank music recommender. Seeking software engineering, cloud/DevOps, or ML engineering roles.'
 
