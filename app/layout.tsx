@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 export const metadata: Metadata = {
   title: 'Armaan Koyalkar | Calling Card',
   description:
-    'IT undergraduate specializing in Full-Stack Development, AI/ML, and DevOps.',
+    'Personal calling card and resume of Armaan Koyalkar, an IT undergraduate specializing in full-stack development, AI/ML, and DevOps.',
   generator: 'v0.app',
   icons: {
     icon: [
